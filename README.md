@@ -1,54 +1,60 @@
-# Memory Matching Game
+# 🎮 Memory Matching Game (JavaFX)
 
-A JavaFX memory matching game built with the FXML + Controller pattern.
+A desktop-based Memory Matching Game built using **JavaFX** and the **FXML + Controller (MVC) pattern**.  
+The goal of the game is to match all pairs of cards in the least number of moves.
 
-## Features
+---
 
-- 4x4 card grid
-- Random shuffle at game start
-- Click two cards at a time
-- Matched pairs remain visible
-- Unmatched cards flip back after a short delay
-- Move counter and pair counter
-- Restart button
-- Game over message when all pairs are found
-- Simple emoji-based cards and basic flip-style animation
+## 🚀 Features
 
-## Project Structure
+- 🧩 4x4 interactive card grid
+- 🔀 Random card shuffle every game
+- 👆 Click two cards at a time
+- ✅ Matched cards stay visible
+- ❌ Unmatched cards flip back automatically
+- 📊 Move counter & pair tracker
+- 🔄 Restart game functionality
+- 🎉 Game completion screen
+- 🎨 Styled UI using CSS
+- 😀 Emoji-based card design
 
-```text
-MemoryMatchingGame/
+---
+
+## 🛠️ Technologies Used
+
+- Java
+- JavaFX
+- FXML (UI Design)
+- Maven (Build Tool)
+
+---
+
+## 📁 Project Structure
+
+JavaProject/
 ├── src/
-│   └── main/
-│       ├── java/
-│       │   └── com/example/memorygame/
-│       │       ├── Main.java
-│       │       ├── controller/GameController.java
-│       │       ├── model/Card.java
-│       │       └── util/GameUtils.java
-│       └── resources/
-│           └── com/example/memorygame/
-│               ├── view/game.fxml
-│               └── styles/style.css
+│ └── main/
+│ ├── java/
+│ │ └── com/example/memorygame/
+│ │ ├── Main.java
+│ │ ├── controller/
+│ │ ├── model/
+│ │ └── util/
+│ └── resources/
+│ └── com/example/memorygame/
+│ ├── view/
+│ └── styles/
 ├── pom.xml
 └── README.md
-```
 
-## Run
+---
 
-### With Maven
+## ▶️ How to Run the Project
+
+### 🔹 Using Maven
 
 ```bash
 mvn clean javafx:run
-```
 
-### Build an executable JAR target
-
-```bash
 mvn clean package
 ```
-
-## Notes
-
-- The default board size is 4x4.
-- To change the size, update `GRID_SIZE` and `PAIRS` in `GameController.java` and adjust the FXML grid constraints if you move to 6x6.
