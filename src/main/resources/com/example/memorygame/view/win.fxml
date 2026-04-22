@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.memorygame.controller.WinController"
+            styleClass="landing-root">
+    <center>
+        <VBox alignment="CENTER" spacing="18" styleClass="landing-card" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="40" right="48" bottom="40" left="48"/>
+            </padding>
+            <Label text="You Win!" styleClass="landing-title" wrapText="true"/>
+            <Label fx:id="resultLabel" text="Total Moves: 0    Time: 00:00" styleClass="landing-subtitle" wrapText="true"/>
+            <Button text="Play Again" onAction="#handlePlayAgain" styleClass="landing-primary-button" maxWidth="Infinity"/>
+            <Button text="Back to Home" onAction="#handleBackToHome" styleClass="landing-secondary-button" maxWidth="Infinity"/>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,196 @@
+.root {
+  -fx-background-color: linear-gradient(
+    to bottom right,
+    #0f172a,
+    #1e293b 50%,
+    #111827
+  );
+  -fx-font-family: "Segoe UI", "Arial";
+}
+
+.landing-root {
+  -fx-background-color: linear-gradient(
+    to bottom right,
+    #050816,
+    #111827 45%,
+    #0f172a
+  );
+}
+
+.landing-card {
+  -fx-background-color: rgba(15, 23, 42, 0.84);
+  -fx-background-radius: 28;
+  -fx-border-radius: 28;
+  -fx-background-insets: 0;
+  -fx-border-color: rgba(222, 227, 234, 0.1);
+  -fx-border-width: 1;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.28), 18, 0.18, 0, 8);
+  -fx-max-width: 420;
+}
+
+.landing-title {
+  -fx-text-fill: #f8fafc;
+  -fx-font-size: 36px;
+  -fx-font-weight: 800;
+  -fx-text-alignment: center;
+}
+
+.landing-subtitle {
+  -fx-text-fill: #cbd5e1;
+  -fx-font-size: 17px;
+  -fx-text-alignment: center;
+}
+
+.landing-primary-button,
+.landing-secondary-button,
+.landing-tertiary-button {
+  -fx-background-radius: 999;
+  -fx-padding: 12 24 12 24;
+  -fx-font-size: 15px;
+  -fx-font-weight: 700;
+  -fx-cursor: hand;
+  -fx-max-width: 260;
+}
+
+.landing-primary-button {
+  -fx-background-color: linear-gradient(to right, #38bdf8, #2563eb);
+  -fx-text-fill: white;
+}
+
+.landing-secondary-button {
+  -fx-background-color: rgba(30, 41, 59, 0.9);
+  -fx-text-fill: #e2e8f0;
+  -fx-border-color: rgba(96, 165, 250, 0.3);
+  -fx-border-width: 1;
+}
+
+.landing-tertiary-button {
+  -fx-background-color: rgba(30, 41, 59, 0.72);
+  -fx-text-fill: #e2e8f0;
+  -fx-border-color: rgba(96, 165, 250, 0.16);
+  -fx-border-width: 1;
+}
+
+.landing-primary-button:hover,
+.landing-secondary-button:hover,
+.landing-tertiary-button:hover {
+  -fx-opacity: 0.95;
+}
+
+.title-label {
+  -fx-text-fill: #f8fafc;
+  -fx-font-size: 32px;
+  -fx-font-weight: 700;
+  -fx-letter-spacing: 0.5px;
+}
+
+.stats-bar {
+  -fx-padding: 14 18 14 18;
+  -fx-background-color: rgba(15, 23, 42, 0.72);
+  -fx-background-radius: 18;
+  -fx-border-color: rgba(148, 163, 184, 0.22);
+  -fx-border-radius: 18;
+}
+
+.stat-label {
+  -fx-text-fill: #e2e8f0;
+  -fx-font-size: 15px;
+  -fx-font-weight: 600;
+}
+
+.status-label {
+  -fx-text-fill: #cbd5e1;
+  -fx-font-size: 15px;
+  -fx-padding: 2 4 0 4;
+}
+
+.status-success {
+  -fx-text-fill: #86efac;
+  -fx-font-weight: 700;
+}
+
+.restart-button {
+  -fx-background-color: linear-gradient(to right, #2563eb, #06b6d4);
+  -fx-text-fill: white;
+  -fx-font-weight: 700;
+  -fx-background-radius: 999;
+  -fx-padding: 10 18 10 18;
+  -fx-cursor: hand;
+}
+
+.restart-button:hover {
+  -fx-opacity: 0.92;
+}
+
+.difficulty-combo {
+  -fx-background-color: rgba(15, 23, 42, 0.92);
+  -fx-text-fill: #e2e8f0;
+  -fx-background-radius: 999;
+  -fx-border-radius: 999;
+  -fx-border-color: rgba(148, 163, 184, 0.28);
+  -fx-padding: 4 8 4 8;
+}
+
+.difficulty-combo .list-cell {
+  -fx-text-fill: #e2e8f0;
+  -fx-background-color: transparent;
+}
+
+.difficulty-combo .arrow-button {
+  -fx-background-color: transparent;
+}
+
+.difficulty-combo .arrow {
+  -fx-background-color: #e2e8f0;
+}
+
+.combo-box-popup .list-view {
+  -fx-background-color: #0f172a;
+  -fx-border-color: rgba(148, 163, 184, 0.28);
+}
+
+.combo-box-popup .list-cell {
+  -fx-text-fill: #e2e8f0;
+  -fx-background-color: #0f172a;
+}
+
+.combo-box-popup .list-cell:hover {
+  -fx-background-color: #1e293b;
+}
+
+.card-button {
+  -fx-background-color: linear-gradient(to bottom right, #f8fafc, #cbd5e1);
+  -fx-text-fill: #0f172a;
+  -fx-font-size: 30px;
+  -fx-font-weight: 800;
+  -fx-background-radius: 18;
+  -fx-border-radius: 18;
+  -fx-border-color: rgba(15, 23, 42, 0.18);
+  -fx-border-width: 2;
+  -fx-cursor: hand;
+  -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.22), 12, 0.18, 0, 5);
+}
+
+.card-button:hover {
+  -fx-background-color: linear-gradient(to bottom right, #ffffff, #e2e8f0);
+}
+
+.card-revealed {
+  -fx-background-color: linear-gradient(to bottom right, #fbbf24, #f97316);
+  -fx-text-fill: white;
+  -fx-border-color: rgba(255, 255, 255, 0.25);
+}
+
+.card-hidden {
+  -fx-background-color: linear-gradient(to bottom right, #f8fafc, #cbd5e1);
+}
+
+.card-button:disabled {
+  -fx-opacity: 1;
+}
+
+.card-matched {
+  -fx-background-color: linear-gradient(to bottom right, #10b981, #059669);
+  -fx-text-fill: white;
+  -fx-border-color: rgba(255, 255, 255, 0.25);
+}
